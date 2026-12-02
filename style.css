@@ -171,7 +171,37 @@ nav a{
     font-size: 1.25rem;
     margin-bottom: 10px;
 }
+.calender{
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 12px;
+}
+.calender h2{
+    text-align: center;
+}
+.grid-calender{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 2px;
+}
 
+.day-name, .date, .empty-day{
+    padding: 12px 4px;
+    text-align: center;
+}
+.day-name{
+    font-weight: bold;
+    color: #5144b4;
+}
+.date {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.date:hover {
+  background: #f0edff;
+}
 
 @media (max-width: 600px) {
     .dashboard {
